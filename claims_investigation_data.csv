@@ -1,0 +1,101 @@
+Claim_ID,Claim_Category,Claim_Status,Claim_Amount_INR,Seller_Eligibility,Transaction_Validated,Related_Party_Flag,Claim_Age_Days,Debit_Age_Days,Tracking_Age_Days,Evidence_Status,Decision_Reason_Group,Final_Decision
+CLM-0001,Category A,Delivered,899,Eligible,No,No,2,7,,Evidence aligned,Transaction validation,No Grant
+CLM-0002,Category A,Delivered,499,Eligible,Yes,No,12,17,,Evidence aligned,Evidence review,Grant
+CLM-0003,Category A,Delivered,299,Eligible,Yes,No,2,7,,Evidence aligned,Evidence review,Grant
+CLM-0004,Category A,Delivered,499,Eligible,Yes,No,13,18,,Evidence aligned,Evidence review,Grant
+CLM-0005,Category A,Delivered,699,Eligible,Yes,No,11,16,,Evidence aligned,Evidence review,Grant
+CLM-0006,Category A,Delivered,1499,Eligible,Yes,No,1,6,,Evidence aligned,Evidence review,Grant
+CLM-0007,Category A,Delivered,299,Eligible,Yes,No,8,13,,Evidence aligned,Evidence review,Grant
+CLM-0008,Category A,Delivered,899,Restricted,Yes,No,13,18,,Evidence aligned,Eligibility review,No Grant
+CLM-0009,Category A,Delivered,699,Restricted,Yes,No,2,7,,Evidence aligned,Eligibility review,No Grant
+CLM-0010,Category A,Delivered,1999,Eligible,Yes,No,4,9,,Evidence aligned,Evidence review,Grant
+CLM-0011,Category A,Delivered,899,Eligible,Yes,No,9,14,,Evidence aligned,Evidence review,Grant
+CLM-0012,Category A,Delivered,299,Eligible,Yes,No,12,17,,Evidence aligned,Evidence review,Grant
+CLM-0013,Category A,Delivered,499,Eligible,Yes,No,5,10,,Evidence aligned,Evidence review,Grant
+CLM-0014,Category A,Delivered,2499,Eligible,Yes,No,14,19,,Evidence aligned,Evidence review,Grant
+CLM-0015,Category A,Delivered,899,Eligible,Yes,No,5,10,,Evidence aligned,Evidence review,Grant
+CLM-0016,Category A,Delivered,1499,Eligible,Yes,No,5,10,,Evidence aligned,Evidence review,Grant
+CLM-0017,Category A,Delivered,1999,Eligible,Yes,No,6,11,,Evidence aligned,Evidence review,Grant
+CLM-0018,Category A,Delivered,699,Eligible,Yes,No,6,11,,Evidence aligned,Evidence review,Grant
+CLM-0019,Category A,Delivered,1199,Eligible,Yes,No,9,14,,Evidence aligned,Evidence review,Grant
+CLM-0020,Category A,Delivered,1499,Eligible,Yes,No,10,15,,Evidence aligned,Evidence review,Grant
+CLM-0021,Category A,Delivered,2499,Eligible,Yes,No,5,10,,Evidence aligned,Evidence review,Grant
+CLM-0022,Category A,Delivered,1499,Eligible,Yes,No,12,17,,Evidence aligned,Evidence review,Grant
+CLM-0023,Category A,Delivered,1999,Eligible,Yes,No,10,15,,Evidence aligned,Evidence review,Grant
+CLM-0024,Category A,Delivered,899,Eligible,Yes,No,12,17,,Evidence aligned,Evidence review,Grant
+CLM-0025,Category A,Delivered,1999,Eligible,Yes,No,6,11,,Evidence aligned,Evidence review,Grant
+CLM-0026,Category A,Delivered,899,Eligible,Yes,No,7,12,,Evidence aligned,Evidence review,Grant
+CLM-0027,Category A,Delivered,1999,Eligible,Yes,No,9,14,,Evidence aligned,Evidence review,Grant
+CLM-0028,Category A,Delivered,499,Eligible,Yes,No,3,8,,Evidence aligned,Evidence review,Grant
+CLM-0029,Category A,Delivered,1499,Eligible,Yes,No,6,11,,Evidence aligned,Evidence review,Grant
+CLM-0030,Category A,Delivered,1499,Eligible,Yes,No,6,11,,Evidence aligned,Evidence review,Grant
+CLM-0031,Category A,Delivered,499,Eligible,Yes,No,8,13,,Evidence aligned,Evidence review,Grant
+CLM-0032,Category A,Delivered,899,Eligible,Yes,No,13,18,,Evidence aligned,Evidence review,Grant
+CLM-0033,Category A,Delivered,1499,Eligible,Yes,No,6,11,,Evidence aligned,Evidence review,Grant
+CLM-0034,Category A,Delivered,699,Eligible,Yes,No,8,13,,Evidence aligned,Evidence review,Grant
+CLM-0035,Category A,Delivered,1499,Eligible,Yes,No,10,15,,Evidence aligned,Evidence review,Grant
+CLM-0036,Category B,Delivered,699,Eligible,No,No,13,18,,Evidence aligned,Transaction validation,No Grant
+CLM-0037,Category B,Delivered,1999,Eligible,No,No,5,10,,Evidence aligned,Transaction validation,No Grant
+CLM-0038,Category B,Delivered,2499,Eligible,Yes,No,6,11,,Evidence aligned,Evidence review,Grant
+CLM-0039,Category B,Delivered,899,Eligible,Yes,No,2,7,,Evidence aligned,Evidence review,Grant
+CLM-0040,Category B,Delivered,699,Eligible,Yes,No,5,10,,Evidence aligned,Evidence review,Grant
+CLM-0041,Category B,Delivered,499,Eligible,Yes,No,14,19,,Evidence aligned,Evidence review,Grant
+CLM-0042,Category B,Delivered,699,Restricted,Yes,No,12,17,,Evidence aligned,Eligibility review,No Grant
+CLM-0043,Category B,Delivered,299,Eligible,Yes,No,8,13,,Evidence aligned,Evidence review,Grant
+CLM-0044,Category B,Delivered,1199,Eligible,Yes,No,9,14,,Evidence aligned,Evidence review,Grant
+CLM-0045,Category B,Delivered,1499,Eligible,Yes,No,9,14,,Evidence aligned,Evidence review,Grant
+CLM-0046,Category B,Delivered,1199,Eligible,Yes,No,3,8,,Evidence aligned,Evidence review,Grant
+CLM-0047,Category B,Delivered,699,Eligible,Yes,No,3,8,,Evidence aligned,Evidence review,Grant
+CLM-0048,Category B,Delivered,699,Eligible,Yes,No,6,11,,Evidence aligned,Evidence review,Grant
+CLM-0049,Category B,Delivered,2499,Eligible,Yes,No,11,16,,Evidence aligned,Evidence review,Grant
+CLM-0050,Category B,Delivered,1499,Eligible,Yes,No,1,6,,Evidence aligned,Evidence review,Grant
+CLM-0051,Category B,Delivered,499,Eligible,Yes,No,2,7,,Evidence aligned,Evidence review,Grant
+CLM-0052,Category B,Delivered,1499,Eligible,Yes,No,10,15,,Evidence aligned,Evidence review,Grant
+CLM-0053,Category B,Delivered,1199,Eligible,Yes,No,4,9,,Evidence aligned,Evidence review,Grant
+CLM-0054,Category B,Delivered,699,Eligible,Yes,No,6,11,,Evidence aligned,Evidence review,Grant
+CLM-0055,Category B,Delivered,1999,Eligible,Yes,Yes,14,19,,Evidence aligned,Relationship review,No Grant
+CLM-0056,Category B,Delivered,699,Eligible,Yes,No,14,19,,Evidence aligned,Evidence review,Grant
+CLM-0057,Category B,Delivered,699,Eligible,Yes,No,8,13,,Evidence aligned,Evidence review,Grant
+CLM-0058,Category B,Delivered,899,Eligible,Yes,No,1,6,,Evidence aligned,Evidence review,Grant
+CLM-0059,Category B,Delivered,299,Eligible,Yes,No,6,11,,Evidence aligned,Evidence review,Grant
+CLM-0060,Category B,Delivered,499,Eligible,Yes,No,11,16,,Evidence aligned,Evidence review,Grant
+CLM-0061,Category B,Delivered,2499,Eligible,Yes,No,8,13,,Evidence aligned,Evidence review,Grant
+CLM-0062,Category B,Delivered,1999,Eligible,Yes,No,11,16,,Evidence aligned,Evidence review,Grant
+CLM-0063,Category B,Delivered,699,Eligible,Yes,No,12,17,,Evidence aligned,Evidence review,Grant
+CLM-0064,Category B,Delivered,1499,Eligible,Yes,No,7,12,,Evidence aligned,Evidence review,Grant
+CLM-0065,Category B,Delivered,2499,Eligible,Yes,No,8,13,,Evidence aligned,Evidence review,Grant
+CLM-0066,Category B,Delivered,899,Eligible,Yes,No,8,13,,Evidence aligned,Evidence review,Grant
+CLM-0067,Category B,Delivered,699,Eligible,Yes,No,13,18,,Evidence aligned,Evidence review,Grant
+CLM-0068,Category B,Delivered,1999,Eligible,Yes,No,10,15,,Evidence aligned,Evidence review,Grant
+CLM-0069,Category B,Delivered,699,Eligible,Yes,No,4,9,,Evidence aligned,Evidence review,Grant
+CLM-0070,Category B,Delivered,299,Eligible,Yes,No,11,16,,Evidence aligned,Evidence review,Grant
+CLM-0071,Category C,Lost in transit,1499,Eligible,No,No,50,42,76.0,Not applicable,Transaction validation,No Grant
+CLM-0072,Category C,Lost in transit,1199,Eligible,No,No,44,10,81.0,Not applicable,Transaction validation,No Grant
+CLM-0073,Category C,Lost in transit,2499,Eligible,Yes,No,25,31,84.0,Not applicable,Timing review,No Grant
+CLM-0074,Category C,Lost in transit,1499,Eligible,Yes,No,37,105,35.0,Not applicable,Timing review,No Grant
+CLM-0075,Category C,Lost in transit,2499,Eligible,Yes,No,76,15,35.0,Not applicable,Timing review,No Grant
+CLM-0076,Category C,Lost in transit,299,Eligible,Yes,No,82,99,35.0,Not applicable,Timing review,No Grant
+CLM-0077,Category C,Lost in transit,899,Eligible,Yes,No,64,107,35.0,Not applicable,Timing review,No Grant
+CLM-0078,Category C,Lost in transit,699,Restricted,Yes,No,96,39,35.0,Not applicable,Eligibility review,No Grant
+CLM-0079,Category C,In transit,499,Eligible,Yes,No,15,70,50.0,Not applicable,Tracking review,No Grant
+CLM-0080,Category C,In transit,1499,Eligible,Yes,No,40,7,51.0,Not applicable,Tracking review,No Grant
+CLM-0081,Category C,In transit,699,Restricted,Yes,No,53,47,52.0,Not applicable,Eligibility review,No Grant
+CLM-0082,Category C,In transit,1999,Eligible,Yes,No,61,15,55.0,Not applicable,Tracking review,No Grant
+CLM-0083,Category C,In transit,699,Eligible,Yes,Yes,34,56,58.0,Not applicable,Relationship review,No Grant
+CLM-0084,Category C,In transit,1499,Eligible,Yes,No,49,20,60.0,Not applicable,Tracking review,No Grant
+CLM-0085,Category C,In transit,1999,Eligible,Yes,No,90,60,63.0,Not applicable,Tracking review,No Grant
+CLM-0086,Category C,Lost in transit,2499,Eligible,Yes,No,12,90,65.0,Not applicable,Tracking review,Grant
+CLM-0087,Category C,Lost in transit,2499,Eligible,Yes,No,56,102,68.0,Not applicable,Tracking review,Grant
+CLM-0088,Category C,Lost in transit,2499,Eligible,Yes,No,98,29,70.0,Not applicable,Tracking review,Grant
+CLM-0089,Category C,Lost in transit,899,Eligible,Yes,No,12,95,72.0,Not applicable,Tracking review,Grant
+CLM-0090,Category C,Lost in transit,299,Eligible,Yes,No,77,2,74.0,Not applicable,Tracking review,Grant
+CLM-0091,Category C,Lost in transit,1199,Eligible,Yes,No,6,87,75.0,Not applicable,Tracking review,Grant
+CLM-0092,Category C,Lost in transit,2499,Eligible,Yes,No,89,89,55.0,Not applicable,Tracking review,Grant
+CLM-0093,Category C,Lost in transit,1999,Eligible,Yes,No,84,76,60.0,Not applicable,Tracking review,Grant
+CLM-0094,Category C,Lost in transit,1499,Eligible,Yes,No,84,59,65.0,Not applicable,Tracking review,Grant
+CLM-0095,Category C,Lost in transit,1199,Eligible,Yes,No,91,98,70.0,Not applicable,Tracking review,Grant
+CLM-0096,Category C,Lost in transit,699,Eligible,Yes,No,65,109,73.0,Not applicable,Tracking review,Grant
+CLM-0097,Category C,Lost in transit,899,Eligible,Yes,No,47,74,75.0,Not applicable,Tracking review,Grant
+CLM-0098,Category C,Lost in transit,1499,Eligible,Yes,No,76,9,52.0,Not applicable,Tracking review,Grant
+CLM-0099,Category C,Lost in transit,299,Eligible,Yes,No,81,102,58.0,Not applicable,Tracking review,Grant
+CLM-0100,Category C,Lost in transit,899,Eligible,Yes,No,29,36,62.0,Not applicable,Tracking review,Grant
